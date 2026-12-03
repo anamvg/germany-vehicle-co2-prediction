@@ -1,0 +1,30 @@
+[project]
+name = "germany-vehicle-co2-prediction"
+version = "0.1.0"
+description = "Machine learning project to predict CO2 emissions of passenger vehicles in Germany using European Environment Agency data."
+readme = "README.md"
+authors = [
+    { name = "anamvg", email = "dr.anamvalencia@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+germany-vehicle-co2-prediction = "germany_vehicle_co2_prediction:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+]
