@@ -1,0 +1,71 @@
+fuel_type,records,variable,missing_count,missing_percentage
+diesel,575005,Ewltp (g/km),1585,0.28
+diesel,575005,m (kg),4,0.0
+diesel,575005,Fm,0,0.0
+diesel,575005,ec (cm3),0,0.0
+diesel,575005,ep (KW),0,0.0
+diesel,575005,z (Wh/km),575005,100.0
+diesel,575005,Electric range (km),575005,100.0
+diesel/electric,14489,Ewltp (g/km),24,0.17
+diesel/electric,14489,m (kg),0,0.0
+diesel/electric,14489,Fm,0,0.0
+diesel/electric,14489,ec (cm3),0,0.0
+diesel/electric,14489,ep (KW),0,0.0
+diesel/electric,14489,z (Wh/km),119,0.82
+diesel/electric,14489,Electric range (km),50,0.35
+e85,62,Ewltp (g/km),51,82.26
+e85,62,m (kg),0,0.0
+e85,62,Fm,0,0.0
+e85,62,ec (cm3),0,0.0
+e85,62,ep (KW),0,0.0
+e85,62,z (Wh/km),62,100.0
+e85,62,Electric range (km),62,100.0
+electric,379913,Ewltp (g/km),0,0.0
+electric,379913,m (kg),0,0.0
+electric,379913,Fm,0,0.0
+electric,379913,ec (cm3),379913,100.0
+electric,379913,ep (KW),3,0.0
+electric,379913,z (Wh/km),7002,1.84
+electric,379913,Electric range (km),8014,2.11
+hydrogen,158,Ewltp (g/km),0,0.0
+hydrogen,158,m (kg),0,0.0
+hydrogen,158,Fm,0,0.0
+hydrogen,158,ec (cm3),158,100.0
+hydrogen,158,ep (KW),0,0.0
+hydrogen,158,z (Wh/km),158,100.0
+hydrogen,158,Electric range (km),158,100.0
+lpg,13694,Ewltp (g/km),186,1.36
+lpg,13694,m (kg),0,0.0
+lpg,13694,Fm,0,0.0
+lpg,13694,ec (cm3),1,0.01
+lpg,13694,ep (KW),0,0.0
+lpg,13694,z (Wh/km),13694,100.0
+lpg,13694,Electric range (km),13694,100.0
+ng,133,Ewltp (g/km),0,0.0
+ng,133,m (kg),0,0.0
+ng,133,Fm,0,0.0
+ng,133,ec (cm3),0,0.0
+ng,133,ep (KW),0,0.0
+ng,133,z (Wh/km),133,100.0
+ng,133,Electric range (km),133,100.0
+petrol,1550929,Ewltp (g/km),6839,0.44
+petrol,1550929,m (kg),7,0.0
+petrol,1550929,Fm,0,0.0
+petrol,1550929,ec (cm3),9,0.0
+petrol,1550929,ep (KW),5,0.0
+petrol,1550929,z (Wh/km),1550929,100.0
+petrol,1550929,Electric range (km),1550929,100.0
+petrol/electric,172317,Ewltp (g/km),883,0.51
+petrol/electric,172317,m (kg),0,0.0
+petrol/electric,172317,Fm,0,0.0
+petrol/electric,172317,ec (cm3),0,0.0
+petrol/electric,172317,ep (KW),0,0.0
+petrol/electric,172317,z (Wh/km),2098,1.22
+petrol/electric,172317,Electric range (km),1463,0.85
+unknown,19,Ewltp (g/km),4,21.05
+unknown,19,m (kg),0,0.0
+unknown,19,Fm,19,100.0
+unknown,19,ec (cm3),0,0.0
+unknown,19,ep (KW),0,0.0
+unknown,19,z (Wh/km),19,100.0
+unknown,19,Electric range (km),19,100.0
